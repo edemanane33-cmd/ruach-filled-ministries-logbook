@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Check-In — Ruach Filled Ministries</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark">
+  <header class="top">
+    <img src="logo.png" alt="logo" class="logo small"/>
+    <div>
+      <h1>Ruach Filled Ministries — Check‑In</h1>
+      <p class="muted">One-day program attendance</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="checkin-form" class="card form-card">
+      <div class="row">
+        <label>Full Name
+          <input id="name" type="text" required placeholder="Jane Doe" />
+        </label>
+        <label>Contact (phone or email)
+          <input id="contact" type="text" placeholder="+233 24 000 0000 or email@example.com" />
+        </label>
+      </div>
+
+      <div class="row">
+        <label>Category
+          <select id="category">
+            <option value="Member">Member</option>
+            <option value="Visitor">Visitor</option>
+            <option value="Guest">Guest</option>
+          </select>
+        </label>
+        <label>Event Date
+          <input id="date" type="date" />
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="submit-btn" type="submit" class="btn primary">Check In</button>
+        <button id="clear-btn" type="button" class="btn secondary">Clear</button>
+      </div>
+
+      <p id="status" class="muted"></p>
+    </form>
+
+    <section class="card small">
+      <h2>Recent Check‑ins</h2>
+      <table id="recent-table" class="table">
+        <thead><tr><th>Name</th><th>Contact</th><th>Category</th><th>Time</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <footer class="muted"><a href="admin-login.html">Admin Login</a></footer>
+  </main>
+
+  <script type="module" src="scripts.js"></script>
+</body>
+</html>

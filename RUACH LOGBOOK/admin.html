@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Admin Dashboard — Ruach Filled Ministries</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark admin">
+  <header class="top admin-top">
+    <img src="logo.png" class="logo small" alt="logo"/>
+    <div>
+      <h1>Attendance Dashboard</h1>
+      <p class="muted">Live attendee list — One-day program</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="toprow">
+        <input id="search" placeholder="Search name or contact" />
+        <select id="filter">
+          <option value="">All</option>
+          <option value="Member">Member</option>
+          <option value="Visitor">Visitor</option>
+          <option value="Guest">Guest</option>
+        </select>
+        <button id="refresh-btn" class="btn">Refresh</button>
+        <button id="export-btn" class="btn primary">Export CSV</button>
+      </div>
+
+      <table id="attendance-table" class="table">
+        <thead><tr><th>#</th><th>Name</th><th>Contact</th><th>Category</th><th>Date</th><th>Time</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <footer class="muted">Secure your Firebase rules before going live.</footer>
+  </main>
+
+  <script type="module" src="admin.js"></script>
+  <script src="firebase-config.js"></script>
+</body>
+</html>

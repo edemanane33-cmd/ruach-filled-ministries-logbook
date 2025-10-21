@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Admin Login — Ruach Filled Ministries</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark">
+  <main class="container" style="max-width:420px">
+    <div class="card">
+      <img src="logo.png" class="logo small" alt="logo"/>
+      <h2>Admin Login</h2>
+      <label>Password
+        <input id="admin-pass" type="password" placeholder="Enter admin password" />
+      </label>
+      <div class="actions">
+        <button id="login-btn" class="btn primary">Login</button>
+      </div>
+      <p class="muted">Password is controlled in <code>admin-config.js</code>.</p>
+    </div>
+  </main>
+
+  <script type="module" src="admin-login.js"></script>
+</body>
+</html>
